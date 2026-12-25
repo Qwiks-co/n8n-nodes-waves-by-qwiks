@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-waves-by-qwiks.wavesByQwiks",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks#credentials" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks#readme" }
+		]
+	}
+}
