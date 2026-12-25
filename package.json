@@ -1,0 +1,63 @@
+{
+	"name": "n8n-nodes-waves-by-qwiks",
+	"version": "1.1.0",
+	"description": "n8n nodes for Waves by Qwiks: WhatsApp, Instagram and email messages, notifications, reminders, contacts, chats, deals, bookings, tasks and tickets",
+	"license": "MIT",
+	"homepage": "https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks#readme",
+	"bugs": {
+		"url": "https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"waves",
+		"qwiks",
+		"whatsapp",
+		"omnichannel",
+		"crm"
+	],
+	"author": {
+		"name": "Qwiks Co",
+		"email": "support@qwiks.co",
+		"url": "https://qwiks.co"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "npm run build && node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/WavesByQwiksApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/WavesByQwiks/WavesByQwiks.node.js",
+			"dist/nodes/WavesByQwiksTrigger/WavesByQwiksTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.4",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
