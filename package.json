@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-waves-by-qwiks",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"description": "n8n nodes for Waves by Qwiks: WhatsApp, Instagram and email messages, notifications, reminders, contacts, chats, deals, bookings, tasks and tickets",
 	"license": "MIT",
 	"homepage": "https://github.com/qwiks-co/n8n-nodes-waves-by-qwiks#readme",
@@ -39,6 +39,9 @@
 		"dist",
 		"!dist/tsconfig.tsbuildinfo"
 	],
+	"publishConfig": {
+		"access": "public"
+	},
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
